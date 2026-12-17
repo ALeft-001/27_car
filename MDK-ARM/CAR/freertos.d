@@ -42,3 +42,11 @@ car\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
 car\freertos.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
 car\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os.h
 car\freertos.o: ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h
+car\freertos.o: ../Module/chassis.h
+car\freertos.o: ../Device/motor.h
+car\freertos.o: ..\Algorithm\pid.h
+car\freertos.o: ../Hardware/electromotor.h
+car\freertos.o: ../Device/board.h
+car\freertos.o: ../Protocol/board_Protocol.h
+car\freertos.o: ../Task/control_task.h
+car\freertos.o: ../Task/board_task.h

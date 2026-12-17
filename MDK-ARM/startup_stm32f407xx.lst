@@ -854,10 +854,9 @@ c/Legacy -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/
 Third_Party/FreeRTOS/Source/CMSIS_RTOS -I../Middlewares/Third_Party/FreeRTOS/So
 urce/portable/RVDS/ARM_CM4F -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I..
 /Drivers/CMSIS/Include -I.\RTE\_CAR -ID:\Keil5\ARM\PACK\ARM\CMSIS\5.0.1\CMSIS\I
-nclude -ID:\Keil5\ARM\PACK\Keil\STM32F4xx_DFP\2.17.0\Drivers\CMSIS\Device\ST\ST
-M32F4xx\Include --predefine="__UVISION_VERSION SETA 524" --predefine="_RTE_ SET
-A 1" --predefine="STM32F407xx SETA 1" --list=startup_stm32f407xx.lst startup_st
-m32f407xx.s
+nclude --predefine="__UVISION_VERSION SETA 524" --predefine="_RTE_ SETA 1" --pr
+edefine="STM32F407xx SETA 1" --list=startup_stm32f407xx.lst startup_stm32f407xx
+.s
 
 
 
