@@ -10,7 +10,7 @@
  */
 #define LEFT_REAR_TEST_ENABLE         1
 #define LEFT_REAR_TEST_DIRECTION      1       /* Only +1 or -1. */
-#define LEFT_REAR_TEST_DUTY           150     /* 0..1000; 150 = 15%. */
+#define LEFT_REAR_TEST_DUTY           500     /* 0..1000; 150 = 15%. */
 #define LEFT_REAR_TEST_START_DELAY_MS 1000U
 #define LEFT_REAR_TEST_MOTOR_ID       2U      /* M3: PE13 / PF6. */
 
